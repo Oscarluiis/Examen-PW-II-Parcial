@@ -1,0 +1,15 @@
+{
+  "name": "petmatch-api",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:1-10.0-bookworm",
+  "forwardPorts": [5080],
+  "postCreateCommand": "dotnet restore PetMatchApi/PetMatchApi.csproj",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "github.copilot.editor.enableAutoCompletions": false
+      }
+    }
+  }
+}
