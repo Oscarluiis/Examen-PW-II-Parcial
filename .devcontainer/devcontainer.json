@@ -1,6 +1,11 @@
 {
   "name": "petmatch-api",
-  "image": "mcr.microsoft.com/devcontainers/dotnet:1-10.0-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/dotnet:2": {
+      "version": "10.0"
+    }
+  },
   "forwardPorts": [5080],
   "postCreateCommand": "dotnet restore PetMatchApi/PetMatchApi.csproj",
   "customizations": {
